@@ -43,31 +43,49 @@ Gsorting is an Android App developed for Android Studio. During 691, the design 
 ============================
 [View Technical Paper as PDF](https://github.com/htmw/2023S-czhang/wiki)|  [Download Technical Paper as Word Document](https://github.com/htmw/2023S-czhang/wiki)
 
-**Design Architecture**
+**CS691 Deliverables**      
+============================
+[Presentations](https://github.com/htmw/2023S-czhang/wiki)[(Sprint Reviews)](https://github.com/htmw/2023S-czhang/wiki)
+
+**Sprint 1**
+
+* [Watch Deliverable 1 Presentation Video](https://github.com/htmw/2023S-czhang/wiki)
+* [Download Deliverable 1 Presentation Video](https://github.com/htmw/2023S-czhang/wiki)
+* [Deliverable 1 Presentation Slide as PowerPoint](https://github.com/htmw/2023S-czhang/wiki)
+* [Deliverable 1 Presentation Slide as PDF](https://github.com/htmw/2023S-czhang/wiki)
+* [MVP Demo](https://github.com/htmw/2023S-czhang/wiki)
+
+
+** Sprint Burndown Charts and Completed Tasks**
+===============================================
+[Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2023S-czhang/wiki)
+
+** Architecture Diagram**     
 =========================
 
-**Squander Application Artifacts**
+**Additional Project Artifacts**
 ==================================
-**Sprint 1**
-=============
-* [Sprint planning]
-* [Scrums]
-* [Sprint demo - video(Youtube Link)]
-* [Sprint 1 Screenshots Preview]
-* [apk]
-* [Spring retrospective]
 
-**Final presentation**
+**Persona 1**
+Environmentally conscious homeowner: This person is environmentally conscious and actively seeks ways to reduce their household's carbon footprint. They may use the Gsorting app to identify and dispose of household waste in an environmentally friendly way. They prefer to use sustainable and reusable products and are willing to pay more for eco-friendly solutions. They are interested in learning new ways to reduce waste and may use social media to share their eco-friendly habits.
 
-**Poster**
+**Persona 2**
 
-* [Presentation]
-* [GSorting.apk]
-**Process description**
+Busy Parent: This character is a busy parent with limited time to do housework. They are looking for an easy and convenient way to sort their waste without having to think for themselves. They can use the Gsorting app to identify waste types and get disposal advice quickly. They prefer to use time-saving products that make their daily lives more manageable.
 
-**Communications**
+**Persona 3**
 
+Student Tenant: This character is a college student who rents an apartment off campus. They may not be familiar with local waste management regulations and are looking for reliable sources of information to help them dispose of waste properly. They are price sensitive and prefer low-cost solutions. They can use the Gsorting app to quickly sort their household waste and avoid fines or penalties for improper disposal. They are tech-savvy and use smartphones to access information and services.
 
+**User Stories**
+================
+[View User Stories Spreadsheet as PDF](https://docs.google.com/document/d/1M9pPDiD5MU555uXLe58aOkegw_ccFuLYVqaYs6feDH0/edit?usp=sharing)|  [View User Stories Spreadsheet as Excel Workbook](https://docs.google.com/spreadsheets/d/1NoLppRjkFDDqooi9NkBS-W0XsYG_xLfF_V7PK9Q6nhc/edit?usp=sharing)
 
+**Acceptance Crieria**
+======================
+[View User Stories Spreadsheet as PDF](https://docs.google.com/spreadsheets/d/1NoLppRjkFDDqooi9NkBS-W0XsYG_xLfF_V7PK9Q6nhc/edit?usp=sharing)|  [View User Stories Spreadsheet as Excel Workbook](https://docs.google.com/document/d/1uXAPbNs7imJmPMRU2cnXmanSkyp98QMkdnpMtPVnzXU/edit?usp=sharing)
 
- 
+**Application Test Cases**
+==========================
+[View Test Cases Spreadsheet as PDF]()|  [View User Stories Spreadsheet as Excel Workbook]()
+
