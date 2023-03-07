@@ -34,6 +34,14 @@ Gsorting is an Android App developed for Android Studio. During 691, the design 
 
 [View Installation Manual as PDF](https://github.com/htmw/2023S-czhang/wiki)|  [Downlaod Installation Manual as Word Document](https://github.com/htmw/2023S-czhang/wiki)
             
+**API Documentation**      
+=====================
+[View API Documentation as PDF](https://github.com/htmw/2023S-czhang/wiki)|  [ Download API Documentation as Word Document](https://github.com/htmw/2023S-czhang/wiki)
+
+
+**Gsorting Technical Paper**      
+============================
+[View Technical Paper as PDF](https://github.com/htmw/2023S-czhang/wiki)|  [Download Technical Paper as Word Document](https://github.com/htmw/2023S-czhang/wiki)
 
 **Design Architecture**
 =========================
