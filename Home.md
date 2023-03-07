@@ -56,11 +56,11 @@ Gsorting is an Android App developed for Android Studio. During 691, the design 
 * [MVP Demo](https://github.com/htmw/2023S-czhang/wiki)
 
 
-** Sprint Burndown Charts and Completed Tasks**
+**Sprint Burndown Charts and Completed Tasks**
 ===============================================
 [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2023S-czhang/wiki)
 
-** Architecture Diagram**     
+**Architecture Diagram**     
 =========================
 
 **Additional Project Artifacts**
