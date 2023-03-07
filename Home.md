@@ -10,7 +10,7 @@ The application has two search methods: text search and photo scan search. Users
 
 **Team Members**
 ===================
-
+![images]https://drive.google.com/file/d/1MaPVbbuNHk53hT_sOADWaIMuY6iUB3Tn/view?usp=sharing
 
 [**Project Design**]
 
