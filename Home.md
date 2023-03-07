@@ -13,7 +13,7 @@ The application has two search methods: text search and photo scan search. Users
 ![images](https://s2.loli.net/2023/03/07/VLrDxqM1IycX75H.jpg)
 
 [**Project Design**]
-
+Gsorting is an Android App developed for Android Studio. During 691, the design prototype of the application was developed, and the database of garbage sorting was accessed, and the image recognition function was added
 
 [**Technologies Used**]
 
