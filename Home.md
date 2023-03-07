@@ -19,6 +19,7 @@ Gsorting is an Android App developed for Android Studio. During 691, the design 
 **Technologies Used**
 =======================
 ![images](https://s2.loli.net/2023/03/07/CJQviFxHVcuslzW.png)
+
 ***Project Name* Final Artifacts**
 ====================================
 
