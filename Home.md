@@ -36,17 +36,13 @@ The application has two search methods: text search and photo scan search. Users
 
 **Poster**
 
-![Poster](https://user-images.githubusercontent.com/98485082/167332921-059466f6-c403-4159-a1f1-17d8b75f1046.jpg)
-
-* [Presentation](https://docs.google.com/presentation/d/1brziLinpylZhij9ILEGMJuDWgAU8_FcsnxdEBjIHKlQ/edit?usp=sharing)
-* [GarSort.apk](https://drive.google.com/file/d/1t-80lN8tOqhfL2KmZN4rpRDp6DCVRbq3/view?usp=sharing)
-
+* [Presentation]
+* [GSorting.apk]
 **Process description**
 
 **Communications**
 
-[![](https://i.imgur.com/md5VyLX.png)](https://discord.com/)
 
-**Tools**
 
- [![](https://i.imgur.com/sUs2pG4.png)](https://github.com/) [![](https://i.imgur.com/DMpHchR.png)](https://developer.android.com/studio) [![](https://i.imgur.com/1jS4ZyR.png)](https://www.google.com/drive/) 
+
+ 
