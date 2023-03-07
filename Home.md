@@ -1,29 +1,26 @@
-**App name:GarSort**
+**GSorting - Pace University Capstone Project**
 ============
-**App Icon**
-![images](https://github.com/mission12237/congying-zhang/blob/main/Garsort.jpg)
-
-**Team** 
+**Project Description** 
 ========
-![8dcae748d24e45f1943a74f5b3d3b98](https://user-images.githubusercontent.com/98485082/159762297-6f6e3f96-2676-4b94-806b-fd699b858a76.jpg)
+"Gsortingr" is a mobile app developed by Pace University students for CS 691 and CS 692 projects. The app aims to help users identify different types of household waste and suggest appropriate ways to dispose of it.
 
+The application has two search methods: text search and photo scan search. Users can either enter keywords related to the waste they want to identify or scan a picture of the waste using their phone's camera. The application then analyzes the image and gets a breakdown of the garbage being queried.
 
-**App description**
+"Gsortingr"  is a useful tool for those who wish to raise environmental awareness by properly disposing of waste. The application's simple interface and user-friendly design enable users to quickly identify and dispose of household waste in a responsible and sustainable manner."
+
+**Team Members**
 ===================
 
-Our app aims to educate users about garbage sorting, and the app supports text search and photo scan search. The popularization of garbage sorting can significantly improve the utilization rate of land, reduce the pollution of garbage to the environment so as to effectively use resources and protect the ecological environment.
 
-[**Idea Proposal**](https://github.com/paceuniversity/cs389s2022team10/blob/main/Ideaproposal.md)
-
-
-[**Calendar**](https://calendar.google.com/calendar/u/0/r?cid=aXZoMmU3NjhzMjRkdGlxZWYwcXZvbzhxcjBAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
-
-[**Product Backlog**](https://docs.google.com/spreadsheets/d/14GesAGBPY1vAy0xSZ4HIVa5PIvUODBU3NjGSW7Az74g/edit#gid=174141824)
+[**Project Design**]
 
 
-[**Architecture & Design**](https://docs.google.com/document/d/1M8maxMr-xeGeZ3gtkJ5t1i9fFcLzJWgzcQh-94aTCc0/edit)
+[**Technologies Used**]
 
-**Content**
+
+[**Design Architecture**]
+
+**Squander Application Artifacts**
 
 **Sprint 1**
 
