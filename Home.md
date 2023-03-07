@@ -1,5 +1,8 @@
 **GSorting - Pace University Capstone Project**
 ===================================================
+
+![images](https://s2.loli.net/2023/03/07/UoXMRbcHt3zwuP1.jpg)
+
 **Project Description** 
 =======================
 "Gsortingr" is a mobile app developed by Pace University students for CS 691 and CS 692 projects. The app aims to help users identify different types of household waste and suggest appropriate ways to dispose of it.
