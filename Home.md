@@ -25,7 +25,7 @@ Gsorting is an Android App developed for Android Studio. During 691, the design 
 
 **Final MVP Demo**
 
-[** Watch MVP Demo Video **]  |  [** Download MVP Demo Video **]  
+[** Watch MVP Demo Video **](https://calendar.google.com/calendar/u/0/r?cid=aXZoMmU3NjhzMjRkdGlxZWYwcXZvbzhxcjBAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)  |  [** Download MVP Demo Video **]  (https://calendar.google.com/calendar/u/0/r?cid=aXZoMmU3NjhzMjRkdGlxZWYwcXZvbzhxcjBAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
 **Design Architecture**
 =========================
