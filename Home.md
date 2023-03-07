@@ -23,9 +23,9 @@ Gsorting is an Android App developed for Android Studio. During 691, the design 
 =========================
 
 **Squander Application Artifacts**
-
+==================================
 **Sprint 1**
-
+=============
 * [Sprint planning]
 * [Scrums]
 * [Sprint demo - video(Youtube Link)]
