@@ -31,7 +31,8 @@ The application's backend will also integrate AWS services, which include Amazon
 ![images](https://s2.loli.net/2023/03/07/CJQviFxHVcuslzW.png)
 ![images](https://upload.wikimedia.org/wikipedia/zh/8/88/Java_logo.png)
 ![images](https://s2.loli.net/2023/03/09/EBesgNy8mz4fctI.png)
-***Project Name* Final Artifacts**
+
+**Gsorting Final Artifacts**
 ====================================
 
 **Final MVP Demo**
