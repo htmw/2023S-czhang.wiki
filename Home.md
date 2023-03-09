@@ -1,7 +1,7 @@
 **GSorting - Pace University Capstone Project**
 ===================================================
 
-![images](https://s2.loli.net/2023/03/07/UoXMRbcHt3zwuP1.jpg)
+![images](https://s2.loli.net/2023/03/09/ZGFlIx5NR97js21.jpg)
 
 **Project Description** 
 =======================
@@ -9,7 +9,7 @@
 
 The application has two search methods: text search and photo scan search. Users can either enter keywords related to the waste they want to identify or scan a picture of the waste using their phone's camera. The application then analyzes the image and gets a breakdown of the garbage being queried.
 
-"Gsortingr"  is a useful tool for those who wish to raise environmental awareness by properly disposing of waste. The application's simple interface and user-friendly design enable users to quickly identify and dispose of household waste in a responsible and sustainable manner."
+"Gsorting"  is a useful tool for those who wish to raise environmental awareness by properly disposing of waste. The application's simple interface and user-friendly design enable users to quickly identify and dispose of household waste in a responsible and sustainable manner."
 
 **Team Members**
 ===================
