@@ -13,7 +13,7 @@ The application has two search methods: text search and photo scan search. Users
 
 **Team Members**
 ===================
-![images](https://s2.loli.net/2023/03/09/XaKhrWU2fzuTPxc.jpg)
+![images](https://s2.loli.net/2023/03/09/rLglXyzI5jFB4OW.jpg)
 
 
 **Project Design**
