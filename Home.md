@@ -21,8 +21,9 @@ Gsorting" application is a mobile application that helps users identify types of
 
 During the first half of the semester, the main development was to prototype the design of the "Gsorting" application and work on optimizing the UI. the user interface of the application was designed to be user-friendly and intuitive, making it easy for the user to navigate and use the features of the application. The user interface includes a camera feature that allows users to take pictures of the trash they want to dispose of. The camera feature will use the mobile device's camera hardware to capture images. A text search interface is also available, allowing users to enter the name of an item to enable searching.
 
-
-Translated with www.DeepL.com/Translator (free version)
+The main way the search function is currently implemented is through access to a database, and subsequent back-end development of the "Gsorting" application will likely use Python as the programming language, with Django as the web framework to complete the implementation of the machine learning algorithms.
+ 
+The application's backend will also integrate AWS services, which include Amazon S3 for storing images, Amazon DynamoDB for storing data, and Amazon EC2 for deploying machine learning models. The machine learning models will be trained on datasets of different types of waste images.
 
 **Technologies Used**
 =======================
