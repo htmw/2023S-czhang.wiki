@@ -5,12 +5,11 @@
 
 **Project Description** 
 =======================
-"Gsortingr" is a mobile app developed by Pace University students for CS 691 and CS 692 projects. The app aims to help users identify different types of household waste and suggest appropriate ways to dispose of it.
+Gsorting is a mobile app developed by Pace University students for projects CS 691 and CS 692. The main goal of the app is to help users identify different types of household waste and offer advice on how to dispose of it properly.
 
-The application has two search methods: text search and photo scan search. Users can either enter keywords related to the waste they want to identify or scan a picture of the waste using their phone's camera. The application then analyzes the image and gets a breakdown of the garbage being queried.
+The application has two search methods: text search and photo scan search. Users can search for trash by typing in relevant keywords or scanning images of trash with their phone's camera. Gsorting then analyzes the image and provides users with a detailed breakdown of the waste.
 
-"Gsorting"  is a useful tool for those who wish to raise environmental awareness by properly disposing of waste. The application's simple interface and user-friendly design enable users to quickly identify and dispose of household waste in a responsible and sustainable manner."
-
+Garbage Sorting is an invaluable tool for individuals who wish to raise environmental awareness by properly disposing of their waste. The app's intuitive interface and user-friendly design enable users to quickly identify and dispose of household waste in a responsible and sustainable manner. Through Gsorting, users can adopt responsible waste disposal practices and contribute to a cleaner and healthier environment.
 **Team Members**
 ===================
 ![images](https://s2.loli.net/2023/03/09/rLglXyzI5jFB4OW.jpg)
