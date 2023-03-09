@@ -28,7 +28,7 @@ The application's backend will also integrate AWS services, which include Amazon
 **Technologies Used**
 =======================
 ![images](https://s2.loli.net/2023/03/07/CJQviFxHVcuslzW.png)
-![images](https://www.google.com/imgres?imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2F3%2F30%2FJava_programming_language_logo.svg%2F1200px-Java_programming_language_logo.svg.png&imgrefurl=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FJava_(programming_language)&tbnid=6YsbFDSVEi3VJM&vet=12ahUKEwiKmMOcw879AhVOFWIAHYc8DZwQMygAegUIARDAAQ..i&docid=ty8cA0ylPEPayM&w=1200&h=2195&itg=1&q=JAVA&ved=2ahUKEwiKmMOcw879AhVOFWIAHYc8DZwQMygAegUIARDAAQ)
+![images](https://upload.wikimedia.org/wikipedia/zh/8/88/Java_logo.png)
 
 ***Project Name* Final Artifacts**
 ====================================
