@@ -105,7 +105,7 @@ The application's backend will also integrate AWS services, which include Amazon
 
 **Acceptance Crieria**
 -----------------------
-[View User Stories Spreadsheet as PDF](https://docs.google.com/spreadsheets/d/1NoLppRjkFDDqooi9NkBS-W0XsYG_xLfF_V7PK9Q6nhc/edit?usp=sharing)|  [View User Stories Spreadsheet as Excel Workbook](https://docs.google.com/document/d/1uXAPbNs7imJmPMRU2cnXmanSkyp98QMkdnpMtPVnzXU/edit?usp=sharing)
+[View Accecptance Crieria Spreadsheet as PDF](https://docs.google.com/spreadsheets/d/1NoLppRjkFDDqooi9NkBS-W0XsYG_xLfF_V7PK9Q6nhc/edit?usp=sharing)|  [View Accecptance Crieria Spreadsheet as Excel Workbook](https://docs.google.com/document/d/1uXAPbNs7imJmPMRU2cnXmanSkyp98QMkdnpMtPVnzXU/edit?usp=sharing)
 
 **Application Test Cases**
 --------------------------
