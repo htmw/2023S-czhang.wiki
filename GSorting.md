@@ -93,15 +93,11 @@ The application's backend will also integrate AWS services, which include Amazon
 
 * [Persona 1](https://github.com/htmw/2023S-czhang/blob/main/Persona%201%20-%20Eco-Conscious%20Edith.pdf)
 
-Environmentally conscious homeowner: This person is environmentally conscious and actively seeks ways to reduce their household's carbon footprint. They may use the Gsorting app to identify and dispose of household waste in an environmentally friendly way. They prefer to use sustainable and reusable products and are willing to pay more for eco-friendly solutions. They are interested in learning new ways to reduce waste and may use social media to share their eco-friendly habits.
+* [Persona 2](https://github.com/htmw/2023S-czhang/blob/main/Persona%202%20-%20Busy%20White.pdf)
 
-* Persona 2
 
-Busy Parent: This character is a busy parent with limited time to do housework. They are looking for an easy and convenient way to sort their waste without having to think for themselves. They can use the Gsorting app to identify waste types and get disposal advice quickly. They prefer to use time-saving products that make their daily lives more manageable.
+* [Persona 3](https://github.com/htmw/2023S-czhang/blob/main/Persona%203.pdf)
 
-* Persona 3
-
-Student Tenant: This character is a college student who rents an apartment off campus. They may not be familiar with local waste management regulations and are looking for reliable sources of information to help them dispose of waste properly. They are price sensitive and prefer low-cost solutions. They can use the Gsorting app to quickly sort their household waste and avoid fines or penalties for improper disposal. They are tech-savvy and use smartphones to access information and services.
 
 **User Stories**
 ----------------
