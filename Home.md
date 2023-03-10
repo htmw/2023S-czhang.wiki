@@ -23,6 +23,8 @@ The application features two search methods: text search and photo scan search. 
 ![images](https://s2.loli.net/2023/03/10/cHnQPEVXoFujOvx.png)
 ![images](https://s2.loli.net/2023/03/10/NrtzFjB816MnE2G.png)
 ![images](https://s2.loli.net/2023/03/10/PDoCEGgpfHkmXlR.png)
+
+![images](https://s2.loli.net/2023/03/10/aFgOTA2pltwPoBx.png)
 Gsorting" application is a mobile application that helps users identify types of garbage and provides advice on how to deal with them. The application was developed on the Android Studio platform using Java as the programming language.
 
 During the first half of the semester, the main development was to prototype the design of the "Gsorting" application and work on optimizing the UI. the user interface of the application was designed to be user-friendly and intuitive, making it easy for the user to navigate and use the features of the application. The user interface includes a camera feature that allows users to take pictures of the trash they want to dispose of. The camera feature will use the mobile device's camera hardware to capture images. A text search interface is also available, allowing users to enter the name of an item to enable searching.
