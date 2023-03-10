@@ -66,8 +66,8 @@ The application's backend will also integrate AWS services, which include Amazon
 **CS691 Deliverables**      
 ======================
 
-Presentations (Sprint 1)
-------------------------
+**Presentations (Sprint 1)**
+----------------------------
 
 **Sprint 1**
 
