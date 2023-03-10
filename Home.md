@@ -101,7 +101,7 @@ The application's backend will also integrate AWS services, which include Amazon
 
 **User Stories**
 ----------------
-[View User Stories Spreadsheet as PDF]()|  [View User Stories Spreadsheet as Excel Workbook]()
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2023S-czhang/blob/main/User%20Story.pdf)|  [View User Stories Spreadsheet as Excel Workbook](https://docs.google.com/spreadsheets/d/1spWzElPoYZDlVFJEZ0RVNqhyUtR7QH6hr10fmKolueY/edit?usp=sharing)
 
 **Acceptance Crieria**
 -----------------------
