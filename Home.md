@@ -101,13 +101,13 @@ The application's backend will also integrate AWS services, which include Amazon
 
 **User Stories**
 ----------------
-[View User Stories Spreadsheet as PDF](https://github.com/htmw/2023S-czhang/blob/main/User%20Story.pdf)|  [View User Stories Spreadsheet as Excel Workbook](https://docs.google.com/spreadsheets/d/1spWzElPoYZDlVFJEZ0RVNqhyUtR7QH6hr10fmKolueY/edit?usp=sharing)
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2023S-czhang/blob/main/User%20Story.pdf)|  [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2023S-czhang/blob/main/User%20Story.xlsx)
 
 **Acceptance Crieria**
 -----------------------
-[View Accecptance Crieria Spreadsheet as PDF](https://github.com/htmw/2023S-czhang/blob/main/Accecptance%20Crieria.pdf) |  [View Accecptance Crieria Spreadsheet as Excel Workbook](https://docs.google.com/spreadsheets/d/1NoLppRjkFDDqooi9NkBS-W0XsYG_xLfF_V7PK9Q6nhc/edit?usp=sharing)
+[View Accecptance Crieria Spreadsheet as PDF](https://github.com/htmw/2023S-czhang/blob/main/Accecptance%20Crieria.pdf) |  [View Accecptance Crieria Spreadsheet as Excel Workbook](https://github.com/htmw/2023S-czhang/blob/main/Accecptance%20Crieria.xlsx)
 
 **Application Test Cases**
 --------------------------
-[View Test Cases Spreadsheet as PDF]()|  [View User Stories Spreadsheet as Excel Workbook]()
+[View Test Cases Spreadsheet as PDF](https://github.com/htmw/2023S-czhang/blob/main/Test%20Cases.pdf)|  [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2023S-czhang/blob/main/Test%20Cases.xlsx)
 
