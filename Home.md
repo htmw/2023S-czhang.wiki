@@ -28,6 +28,7 @@ During the first half of the semester, the main development was to prototype the
 The main way the search function is currently implemented is through access to a database, and subsequent back-end development of the "Gsorting" application will likely use Python as the programming language, with Django as the web framework to complete the implementation of the machine learning algorithms.
  
 The application's backend will also integrate AWS services, which include Amazon S3 for storing images, Amazon DynamoDB for storing data, and Amazon EC2 for deploying machine learning models. 
+
 **Languages and Tools**
 =======================
 ![images](https://s2.loli.net/2023/03/07/CJQviFxHVcuslzW.png)
