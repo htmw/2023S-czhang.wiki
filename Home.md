@@ -55,7 +55,7 @@ The application's backend will also integrate AWS services, which include Amazon
 
 [View API Documentation as PDF](https://github.com/htmw/2023S-czhang/wiki)|  [ Download API Documentation as Word Document](https://github.com/htmw/2023S-czhang/wiki)
 
-**Project Name* Technical Paper**
+**GSorting Technical Paper**
 
 [View Technical Paper as PDF]() | [Download Technical Paper as Word Document]
 
