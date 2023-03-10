@@ -49,7 +49,7 @@ The application's backend will also integrate AWS services, which include Amazon
 
 **Installation Manual**
 
-[View Installation Manual as PDF](https://github.com/htmw/2023S-czhang/wiki)|  [Downlaod Installation Manual as Word Document](https://github.com/htmw/2023S-czhang/wiki)
+[View Installation Manual as PDF](https://github.com/htmw/2023S-czhang/blob/main/Gsorting.pdf)|  [Downlaod Installation Manual as Word Document](https://github.com/htmw/2023S-czhang/wiki)
             
 **API Documentation**      
 
