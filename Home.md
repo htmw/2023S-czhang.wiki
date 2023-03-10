@@ -57,7 +57,7 @@ The application's backend will also integrate AWS services, which include Amazon
 
 **GSorting Technical Paper**
 
-[View Technical Paper as PDF]() | [Download Technical Paper as Word Document]
+[View Technical Paper as PDF](https://github.com/htmw/2023S-czhang/blob/main/GSorting%20Technical%20Paper.pdf) | [Download Technical Paper as Word Document](https://docs.google.com/document/d/1OMcFK5wabUx3ajVnHugdkFdBH8R8nZdd/edit?usp=sharing&ouid=110045665395727817616&rtpof=true&sd=true)
 
 **CS691 Deliverables**      
 ======================
