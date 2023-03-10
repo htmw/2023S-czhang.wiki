@@ -42,7 +42,7 @@ The application's backend will also integrate AWS services, which include Amazon
 **Final MVP Demo**
 ------------------
 
-[Installation Manual](https://github.com/htmw/2023S-czhang/wiki)  |  [Download MVP Demo Video](https://github.com/htmw/2023S-czhang/wiki)
+[Watch MVP Demo Video](https://github.com/htmw/2023S-czhang/wiki)  |  [Download MVP Demo Video](https://github.com/htmw/2023S-czhang/wiki)
 
 **Application Manuals**
 -----------------------
