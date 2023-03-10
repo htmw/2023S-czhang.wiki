@@ -42,7 +42,7 @@ The application's backend will also integrate AWS services, which include Amazon
 **Final MVP Demo**
 ------------------
 
-[Watch MVP Demo Video](https://github.com/htmw/2023S-czhang/wiki)  |  [Download MVP Demo Video](https://github.com/htmw/2023S-czhang/wiki)
+[Watch MVP Demo Video](https://youtube.com/shorts/v-zTi1481Ak?feature=share)  |  [Download MVP Demo Video](https://youtube.com/shorts/v-zTi1481Ak?feature=share)
 
 **Application Manuals**
 -----------------------
@@ -53,7 +53,7 @@ The application's backend will also integrate AWS services, which include Amazon
             
 **API Documentation（sprint2）**      
 
-[View API Documentation as PDF](https://github.com/htmw/2023S-czhang/wiki)|  [ Download API Documentation as Word Document](https://github.com/htmw/2023S-czhang/wiki)
+[View API Documentation as PDF]|  [ Download API Documentation as Word Document]
 
 **GSorting Technical Paper**
 
