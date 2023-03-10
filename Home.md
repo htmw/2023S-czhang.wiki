@@ -1,5 +1,5 @@
 **GSorting - Pace University Capstone Project**
-===================================================
+===============================================
 
 ![images](https://s2.loli.net/2023/03/09/ZGFlIx5NR97js21.jpg)
 
@@ -29,7 +29,7 @@ The main way the search function is currently implemented is through access to a
  
 The application's backend will also integrate AWS services, which include Amazon S3 for storing images, Amazon DynamoDB for storing data, and Amazon EC2 for deploying machine learning models. The machine learning models will be trained on datasets of different types of waste images.
 
-**Technologies Used**
+**Languages and Tools**
 =======================
 ![images](https://s2.loli.net/2023/03/07/CJQviFxHVcuslzW.png)
 ![images](https://upload.wikimedia.org/wikipedia/zh/8/88/Java_logo.png)
@@ -40,6 +40,7 @@ The application's backend will also integrate AWS services, which include Amazon
 ====================================
 
 **Final MVP Demo**
+------------------
 
 [Installation Manual](https://github.com/htmw/2023S-czhang/wiki)  |  [Download MVP Demo Video](https://github.com/htmw/2023S-czhang/wiki)
 
