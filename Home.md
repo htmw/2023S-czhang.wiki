@@ -83,7 +83,7 @@ The application's backend will also integrate AWS services, which include Amazon
 [Conceptual Diagram]()
 [Sequence Diagram](https://lucid.app/lucidchart/caa4cd6e-c029-4381-b78a-884ae53e198d/edit?viewport_loc=-110%2C-115%2C2788%2C1489%2C0_0&invitationId=inv_366254cd-acf9-4983-a0a8-480b0b23cac6)
 [Class Diagram (UML Diagram)]()
-[Use Case Diagram)]()
+[Use Case Diagram)](https://github.com/htmw/2023S-czhang/blob/main/IMG_0329.JPG)
 
 **Additional Project Artifacts**
 ==================================
