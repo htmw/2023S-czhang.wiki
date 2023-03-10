@@ -59,10 +59,6 @@ The application's backend will also integrate AWS services, which include Amazon
 
 [View Technical Paper as PDF]() | [Download Technical Paper as Word Document]
 
-**Gsorting Technical Paper**      
-============================
-[View Technical Paper as PDF](https://github.com/htmw/2023S-czhang/wiki)|  [Download Technical Paper as Word Document](https://github.com/htmw/2023S-czhang/wiki)
-
 **CS691 Deliverables**      
 ======================
 
