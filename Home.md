@@ -64,8 +64,10 @@ The application's backend will also integrate AWS services, which include Amazon
 [View Technical Paper as PDF](https://github.com/htmw/2023S-czhang/wiki)|  [Download Technical Paper as Word Document](https://github.com/htmw/2023S-czhang/wiki)
 
 **CS691 Deliverables**      
-============================
-[Presentations](https://github.com/htmw/2023S-czhang/wiki)[(Sprint Reviews)](https://github.com/htmw/2023S-czhang/wiki)
+======================
+
+Presentations (Sprint 1)
+------------------------
 
 **Sprint 1**
 
@@ -77,14 +79,21 @@ The application's backend will also integrate AWS services, which include Amazon
 
 
 **Sprint Burndown Charts and Completed Tasks**
-===============================================
+-----------------------------------------------
 [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2023S-czhang/wiki)
 
 **Architecture Diagram**     
-=========================
+-------------------------
+[Conceptual Diagram]()
+[Sequence Diagram]()
+[Class Diagram (UML Diagram)]()
+[Use Case Diagram)]()
 
 **Additional Project Artifacts**
 ==================================
+
+**Product Personas**
+--------------------
 
 * Persona 1
 
@@ -99,14 +108,14 @@ Busy Parent: This character is a busy parent with limited time to do housework. 
 Student Tenant: This character is a college student who rents an apartment off campus. They may not be familiar with local waste management regulations and are looking for reliable sources of information to help them dispose of waste properly. They are price sensitive and prefer low-cost solutions. They can use the Gsorting app to quickly sort their household waste and avoid fines or penalties for improper disposal. They are tech-savvy and use smartphones to access information and services.
 
 **User Stories**
-================
+----------------
 [View User Stories Spreadsheet as PDF](https://docs.google.com/document/d/1M9pPDiD5MU555uXLe58aOkegw_ccFuLYVqaYs6feDH0/edit?usp=sharing)|  [View User Stories Spreadsheet as Excel Workbook](https://docs.google.com/spreadsheets/d/1NoLppRjkFDDqooi9NkBS-W0XsYG_xLfF_V7PK9Q6nhc/edit?usp=sharing)
 
 **Acceptance Crieria**
-======================
+-----------------------
 [View User Stories Spreadsheet as PDF](https://docs.google.com/spreadsheets/d/1NoLppRjkFDDqooi9NkBS-W0XsYG_xLfF_V7PK9Q6nhc/edit?usp=sharing)|  [View User Stories Spreadsheet as Excel Workbook](https://docs.google.com/document/d/1uXAPbNs7imJmPMRU2cnXmanSkyp98QMkdnpMtPVnzXU/edit?usp=sharing)
 
 **Application Test Cases**
-==========================
+--------------------------
 [View Test Cases Spreadsheet as PDF]()|  [View User Stories Spreadsheet as Excel Workbook]()
 
