@@ -91,7 +91,7 @@ The application's backend will also integrate AWS services, which include Amazon
 **Product Personas**
 --------------------
 
-* Persona 1
+* [Persona 1](https://github.com/htmw/2023S-czhang/blob/main/Persona%201%20-%20Eco-Conscious%20Edith.pdf)
 
 Environmentally conscious homeowner: This person is environmentally conscious and actively seeks ways to reduce their household's carbon footprint. They may use the Gsorting app to identify and dispose of household waste in an environmentally friendly way. They prefer to use sustainable and reusable products and are willing to pay more for eco-friendly solutions. They are interested in learning new ways to reduce waste and may use social media to share their eco-friendly habits.
 
