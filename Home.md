@@ -76,7 +76,7 @@ The application's backend will also integrate AWS services, which include Amazon
 
 **Sprint Burndown Charts and Completed Tasks**
 -----------------------------------------------
-[Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2023S-czhang/wiki)
+[Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2023S-czhang/blob/main/Burn-down%20chart.pdf)
 
 **Architecture Diagram**     
 -------------------------
