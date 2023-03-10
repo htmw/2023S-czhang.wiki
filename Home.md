@@ -57,7 +57,7 @@ The application's backend will also integrate AWS services, which include Amazon
 
 **Project Name* Technical Paper**
 
-[#View Technical Paper as PDF]
+[View Technical Paper as PDF]() | [Download Technical Paper as Word Document]
 
 **Gsorting Technical Paper**      
 ============================
