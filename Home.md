@@ -69,8 +69,8 @@ The application's backend will also integrate AWS services, which include Amazon
 
 * [Watch Deliverable 1 Presentation Video]
 * [Download Deliverable 1 Presentation Video](
-* [Deliverable 1 Presentation Slide as PowerPoint](https://github.com/htmw/2023S-czhang/wiki)
-* [Deliverable 1 Presentation Slide as PDF](https://github.com/htmw/2023S-czhang/wiki)
+* [Deliverable 1 Presentation Slide as PowerPoint](https://github.com/htmw/2023S-czhang/blob/main/Garbage%20Sorting.pptx)
+* [Deliverable 1 Presentation Slide as PDF](https://github.com/htmw/2023S-czhang/blob/main/Garbage%20Sorting%20pptx.pdf)
 * [MVP Demo](https://youtube.com/shorts/v-zTi1481Ak?feature=share)  |  [Download MVP Demo Video](https://youtube.com/shorts/v-zTi1481Ak?feature=share)
 
 
