@@ -42,7 +42,7 @@ The application's backend will also integrate AWS services, which include Amazon
 **Final MVP Demo**
 ------------------
 
-[Watch MVP Demo Video](https://youtube.com/shorts/v-zTi1481Ak?feature=share)  |  [Download MVP Demo Video](https://youtube.com/shorts/v-zTi1481Ak?feature=share)
+[Watch MVP Demo Video]
 
 **Application Manuals**
 -----------------------
@@ -67,11 +67,11 @@ The application's backend will also integrate AWS services, which include Amazon
 
 **Sprint 1**
 
-* [Watch Deliverable 1 Presentation Video](https://github.com/htmw/2023S-czhang/wiki)
-* [Download Deliverable 1 Presentation Video](https://github.com/htmw/2023S-czhang/wiki)
+* [Watch Deliverable 1 Presentation Video]
+* [Download Deliverable 1 Presentation Video](
 * [Deliverable 1 Presentation Slide as PowerPoint](https://github.com/htmw/2023S-czhang/wiki)
 * [Deliverable 1 Presentation Slide as PDF](https://github.com/htmw/2023S-czhang/wiki)
-* [MVP Demo](https://github.com/htmw/2023S-czhang/wiki)
+* [MVP Demo](https://youtube.com/shorts/v-zTi1481Ak?feature=share)  |  [Download MVP Demo Video](https://youtube.com/shorts/v-zTi1481Ak?feature=share)
 
 
 **Sprint Burndown Charts and Completed Tasks**
