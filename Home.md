@@ -16,11 +16,10 @@ The application features two search methods: text search and photo scan search. 
 ![images](https://s2.loli.net/2023/03/09/rLglXyzI5jFB4OW.jpg)
 
 
-[**Project Design**](https://github.com/htmw/2023S-czhang/blob/main/Project%20Design.jpg)
-
+[**Project Design**](https://github.com/htmw/2023S-czhang/blob/main/Project%20design%20.pdf)
 ====================
 
-![images](https://github.com/htmw/2023S-czhang/blob/main/Project%20Design.jpg)
+![images](https://s2.loli.net/2023/03/10/aFgOTA2pltwPoBx.png)
 
 Gsorting" application is a mobile application that helps users identify types of garbage and provides advice on how to deal with them. The application was developed on the Android Studio platform using Java as the programming language.
 
@@ -50,7 +49,7 @@ The application's backend will also integrate AWS services, which include Amazon
 
 **Installation Manual**
 
-[View Installation Manual as PDF](https://github.com/htmw/2023S-czhang/blob/main/Gsorting.pdf)|  [Downlaod Installation Manual as Word Document](https://github.com/htmw/2023S-czhang/blob/main/Gsorting.docx)
+[View Installation Manual as PDF](https://github.com/htmw/2023S-czhang/blob/main/Gsorting.pdf)|  [Downlaod Installation Manual as Word Document](https://docs.google.com/document/d/16wlb9xQ-ynHSeg0XkZREXpl-pUN0FrKz/edit?usp=sharing&ouid=110045665395727817616&rtpof=true&sd=true)
             
 **API Documentation（sprint2）**      
 
