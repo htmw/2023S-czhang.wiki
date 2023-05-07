@@ -16,7 +16,7 @@ The application features two search methods: text search and photo scan search. 
 ![images](https://s2.loli.net/2023/03/09/rLglXyzI5jFB4OW.jpg)
 
 
-[**Project Design**](https://github.com/htmw/2023S-czhang/blob/main/Project%20design%20.pdf)
+**Project Design**
 ====================
 
 ![images](https://github.com/htmw/2023S-czhang/blob/main/Project%20Design.jpg)
