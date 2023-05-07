@@ -19,7 +19,7 @@ The application features two search methods: text search and photo scan search. 
 [**Project Design**](https://github.com/htmw/2023S-czhang/blob/main/Project%20design%20.pdf)
 ====================
 
-![images](https://s2.loli.net/2023/03/10/aFgOTA2pltwPoBx.png)
+![images](https://github.com/htmw/2023S-czhang/blob/main/Project%20Design.jpg)
 
 Gsorting" application is a mobile application that helps users identify types of garbage and provides advice on how to deal with them. The application was developed on the Android Studio platform using Java as the programming language.
 
