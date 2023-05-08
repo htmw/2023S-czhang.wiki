@@ -113,7 +113,7 @@ In the second half of the semester, Gsorting's search backend was changed to a d
 
 **User Stories**
 ----------------
-[View User Stories Spreadsheet as PDF](https://github.com/htmw/2023S-czhang/blob/main/Product%20Backlog.pdf)|  [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2023S-czhang/blob/main/Product%20Backlog.xlsx)
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2023S-czhang/blob/main/User%20Story%20Final.pdf)|  [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2023S-czhang/blob/main/User%20Story%20Final.xlsx)
 
 **Acceptance Crieria**
 -----------------------
