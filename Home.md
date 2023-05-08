@@ -121,5 +121,5 @@ In the second half of the semester, Gsorting's search backend was changed to a d
 
 **Application Test Cases**
 --------------------------
-[View Test Cases Spreadsheet as PDF](https://github.com/htmw/2023S-czhang/blob/main/Test%20Cases.pdf)|  [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2023S-czhang/blob/main/Test%20Cases.xlsx)
+[View Test Cases Spreadsheet as PDF](https://github.com/htmw/2023S-czhang/blob/main/Application%20Test%20Cases.pdf)|  [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2023S-czhang/blob/main/Application%20Test%20Cases.xlsx)
 
