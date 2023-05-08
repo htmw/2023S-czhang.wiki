@@ -76,7 +76,8 @@ In the second half of the semester, Gsorting's search backend was changed to a d
 **Sprint Burndown Charts and Completed Tasks**
 -----------------------------------------------
 [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2023S-czhang/blob/main/Sprint%201%20Burn-down%20chart.pdf)
-**Presentations (Sprint 1)**
+
+**Presentations (Sprint 2)**
 ----------------------------
 
 **Sprint 2**
@@ -90,7 +91,7 @@ In the second half of the semester, Gsorting's search backend was changed to a d
 
 **Sprint Burndown Charts and Completed Tasks**
 -----------------------------------------------
-[Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2023S-czhang/blob/main/Sprint%201%20Burn-down%20chart.pdf)
+[Sprint 1 Burndown Chart and Completed Tasks]()
 
 
 **Architecture Diagram**     
