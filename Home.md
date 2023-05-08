@@ -33,10 +33,7 @@ In the second half of the semester, Gsorting's search backend was changed to a d
 
 **Languages and Tools**
 =======================
-![images](https://s2.loli.net/2023/03/07/CJQviFxHVcuslzW.png)
-![images](https://upload.wikimedia.org/wikipedia/zh/8/88/Java_logo.png)
-![images](https://s2.loli.net/2023/03/09/EBesgNy8mz4fctI.png)
-![images](https://code.visualstudio.com/assets/branding/app-icon.png)
+![images](https://github.com/htmw/2023S-czhang/blob/main/Language%20and%20Tool.jpg)
 
 **Gsorting Final Artifacts**
 ====================================
@@ -44,7 +41,7 @@ In the second half of the semester, Gsorting's search backend was changed to a d
 **Final MVP Demo**
 ------------------
 
-[Watch MVP Demo Video]
+[Watch MVP Demo Video](https://youtu.be/1pFVk-YiBwQ)
 
 **Application Manuals**
 -----------------------
@@ -79,6 +76,22 @@ In the second half of the semester, Gsorting's search backend was changed to a d
 **Sprint Burndown Charts and Completed Tasks**
 -----------------------------------------------
 [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2023S-czhang/blob/main/Sprint%201%20Burn-down%20chart.pdf)
+**Presentations (Sprint 1)**
+----------------------------
+
+**Sprint 2**
+
+* [Watch Deliverable 1 Presentation Video]()
+* [Download Deliverable 1 Presentation Video]()
+* [Deliverable 1 Presentation Slide as PowerPoint]()
+* [Deliverable 1 Presentation Slide as PDF]()
+* [MVP Demo](https://youtu.be/1pFVk-YiBwQ)  |  [Download MVP Demo Video](https://youtu.be/1pFVk-YiBwQ)
+
+
+**Sprint Burndown Charts and Completed Tasks**
+-----------------------------------------------
+[Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2023S-czhang/blob/main/Sprint%201%20Burn-down%20chart.pdf)
+
 
 **Architecture Diagram**     
 -------------------------
@@ -96,7 +109,6 @@ In the second half of the semester, Gsorting's search backend was changed to a d
 * [Persona 1](https://github.com/htmw/2023S-czhang/blob/main/Persona%201%20-%20Eco-Conscious%20Edith.pdf)
 
 * [Persona 2](https://github.com/htmw/2023S-czhang/blob/main/Persona%202%20-%20Busy%20White.pdf)
-
 
 * [Persona 3](https://github.com/htmw/2023S-czhang/blob/main/Persona%203.pdf)
 
