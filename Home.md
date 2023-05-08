@@ -117,7 +117,7 @@ In the second half of the semester, Gsorting's search backend was changed to a d
 
 **Acceptance Crieria**
 -----------------------
-[View Accecptance Crieria Spreadsheet as PDF](https://github.com/htmw/2023S-czhang/blob/main/Accecptance%20Crieria.pdf) |  [View Accecptance Crieria Spreadsheet as Excel Workbook](https://github.com/htmw/2023S-czhang/blob/main/Accecptance%20Crieria.xlsx)
+[View Accecptance Crieria Spreadsheet as PDF](https://github.com/htmw/2023S-czhang/blob/main/Acceptance%20Crieria.pdf) |  [View Accecptance Crieria Spreadsheet as Excel Workbook](https://github.com/htmw/2023S-czhang/blob/main/Acceptance%20Crieria.xlsx)
 
 **Application Test Cases**
 --------------------------
