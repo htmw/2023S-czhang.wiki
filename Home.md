@@ -92,8 +92,11 @@ In the second half of the semester, Gsorting's search backend was changed to a d
 **Architecture Diagram**     
 -------------------------
 [Conceptual Diagram](https://github.com/htmw/2023S-czhang/blob/main/IMG_0332.jpg)
+
 [Sequence Diagram](https://lucid.app/lucidchart/caa4cd6e-c029-4381-b78a-884ae53e198d/edit?viewport_loc=-110%2C-115%2C2788%2C1489%2C0_0&invitationId=inv_366254cd-acf9-4983-a0a8-480b0b23cac6)
+
 [Class Diagram (UML Diagram)](https://github.com/htmw/2023S-czhang/blob/main/Uml-6.jpg)
+
 [Use Case Diagram)](https://github.com/htmw/2023S-czhang/blob/main/IMG_0329.JPG)
 
 **Additional Project Artifacts**
