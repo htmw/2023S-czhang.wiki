@@ -41,7 +41,7 @@ In the second half of the semester, Gsorting's search backend was changed to a d
 
 **Installation Manual**
 
-[View Installation Manual as PDF](https://github.com/htmw/2023S-czhang/blob/main/Gsorting.pdf)|  [Downlaod Installation Manual as Word Document](https://docs.google.com/document/d/16wlb9xQ-ynHSeg0XkZREXpl-pUN0FrKz/edit?usp=sharing&ouid=110045665395727817616&rtpof=true&sd=true)
+[View Installation Manual as PDF](https://github.com/htmw/2023S-czhang/blob/main/Gsorting%20Download.pdf)|  [Downlaod Installation Manual as Word Document](https://github.com/htmw/2023S-czhang/blob/main/Gsorting%20Download.docx)
             
 **API Documentation（sprint2）**      
 
