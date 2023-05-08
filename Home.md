@@ -77,10 +77,10 @@ In the second half of the semester, Gsorting's search backend was changed to a d
 
 **Sprint 2**
 
-* [Watch Deliverable 1 Presentation Video]()
-* [Download Deliverable 1 Presentation Video]()
-* [Deliverable 1 Presentation Slide as PowerPoint]()
-* [Deliverable 1 Presentation Slide as PDF]()
+* [Watch Deliverable 1 Presentation Video]
+* [Download Deliverable 1 Presentation Video]
+* [Deliverable 1 Presentation Slide as PowerPoint]
+* [Deliverable 1 Presentation Slide as PDF]
 * [Final MVP Demo](https://youtu.be/1pFVk-YiBwQ)  |  [Download Final MVP Demo Video](https://youtu.be/1pFVk-YiBwQ)
 
 
@@ -88,7 +88,7 @@ In the second half of the semester, Gsorting's search backend was changed to a d
 -----------------------------------------------
 [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2023S-czhang/blob/main/Sprint%201%20Burn-down%20chart.pdf)
 
-[Sprint 2 Burndown Chart and Completed Tasks]()
+[Sprint 2 Burndown Chart and Completed Tasks]
 
 
 **Architecture Diagram**     
