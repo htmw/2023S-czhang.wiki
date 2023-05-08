@@ -76,8 +76,8 @@ In the second half of the semester, Gsorting's search backend was changed to a d
 
 * [Watch Deliverable 1 Presentation Video]
 * [Download Deliverable 1 Presentation Video]
-* [Deliverable 1 Presentation Slide as PowerPoint]
-* [Deliverable 1 Presentation Slide as PDF]
+* [Deliverable 1 Presentation Slide as PowerPoint](https://github.com/htmw/2023S-czhang/blob/main/Garbage%20Sorting%2002.pptx)
+* [Deliverable 1 Presentation Slide as PDF](https://github.com/htmw/2023S-czhang/blob/main/Garbage%20Sorting%2002.pdf)
 * [Final MVP Demo](https://youtu.be/1pFVk-YiBwQ)  |  [Download Final MVP Demo Video](https://youtu.be/1pFVk-YiBwQ)
 
 
