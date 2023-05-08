@@ -48,17 +48,17 @@ In the second half of the semester, Gsorting's search backend was changed to a d
             
 **API Documentation（sprint2）**      
 
-[View API Documentation as PDF]|  [ Download API Documentation as Word Document]
+[View API Documentation as PDF](https://github.com/htmw/2023S-czhang/blob/main/API%20Documentation.pdf)|  [ Download API Documentation as Word Document](https://github.com/htmw/2023S-czhang/blob/main/API%20Documentation.docx)
 
 **GSorting Technical Paper**
 
 [View Technical Paper as PDF](https://github.com/htmw/2023S-czhang/blob/main/GSorting%20Technical%20Paper.pdf) | [Download Technical Paper as Word Document](https://docs.google.com/document/d/1OMcFK5wabUx3ajVnHugdkFdBH8R8nZdd/edit?usp=sharing&ouid=110045665395727817616&rtpof=true&sd=true)
 
-**CS691 and CS692 Deliverables**      
-================================
+**CS691  Deliverables**      
+=======================
 
-**Presentations (Sprint 1)**
-----------------------------
+**Presentations**
+-----------------
 
 **Sprint 1**
 
@@ -69,9 +69,11 @@ In the second half of the semester, Gsorting's search backend was changed to a d
 * [MVP Demo](https://youtube.com/shorts/v-zTi1481Ak?feature=share)  |  [Download MVP Demo Video](https://youtube.com/shorts/v-zTi1481Ak?feature=share)
 
 
+**CS692  Deliverables**      
+=========================
 
-**Presentations (Sprint 2)**
-----------------------------
+**Presentations**
+-----------------
 
 **Sprint 2**
 
