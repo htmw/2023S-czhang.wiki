@@ -38,10 +38,6 @@ In the second half of the semester, Gsorting's search backend was changed to a d
 **Gsorting Final Artifacts**
 ====================================
 
-**Final MVP Demo**
-------------------
-
-[Watch MVP Demo Video](https://youtu.be/1pFVk-YiBwQ)
 
 **Application Manuals**
 -----------------------
@@ -83,7 +79,7 @@ In the second half of the semester, Gsorting's search backend was changed to a d
 * [Download Deliverable 1 Presentation Video]()
 * [Deliverable 1 Presentation Slide as PowerPoint]()
 * [Deliverable 1 Presentation Slide as PDF]()
-* [MVP Demo](https://youtu.be/1pFVk-YiBwQ)  |  [Download MVP Demo Video](https://youtu.be/1pFVk-YiBwQ)
+* [Final MVP Demo](https://youtu.be/1pFVk-YiBwQ)  |  [Download Final MVP Demo Video](https://youtu.be/1pFVk-YiBwQ)
 
 
 **Sprint Burndown Charts and Completed Tasks**
