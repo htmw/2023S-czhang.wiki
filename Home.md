@@ -94,7 +94,7 @@ In the second half of the semester, Gsorting's search backend was changed to a d
 
 [Sequence Diagram](https://github.com/htmw/2023S-czhang/blob/main/Sequence%20Diagram.png)
 
-[Class Diagram (UML Diagram)](https://github.com/htmw/2023S-czhang/blob/main/Uml-6.jpg)
+[Class Diagram (UML Diagram)](https://github.com/htmw/2023S-czhang/blob/main/Class%20Diagram.jpg)
 
 [Use Case Diagram](https://github.com/htmw/2023S-czhang/blob/main/Use%20Case%20Diagram.jpg)
 
