@@ -83,7 +83,7 @@ In the second half of the semester, Gsorting's search backend was changed to a d
 
 **Sprint Burndown Charts and Completed Tasks**
 -----------------------------------------------
-[Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2023S-czhang/blob/main/Sprint%201%20Burn-down%20chart.pdf)
+[Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2023S-czhang/blob/main/Sprint%201%20Burndown%20Chart%20and%20Completed%20Tasks.pdf)
 
 [Sprint 2 Burndown Chart and Completed Tasks]
 
