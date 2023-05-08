@@ -27,16 +27,13 @@ During the first half of the semester, the main development was to prototype the
 
 The main way the search function is currently implemented is through access to a database, and subsequent back-end development of the "Gsorting" application will likely use Python as the programming language, with Django as the web framework to complete the implementation of the machine learning algorithms.
 
-In the second half of the semester, Gsorting's search backend was changed to a deep learning model, user features were added, and the ability to edit spam notes. Users will be able to edit their own garbage sorting notes. The UI has also been integrated, combining the original two interfaces into one, so users can more quickly see the type of trash they are searching for and suggestions for disposal.
+In the second half of the semester, Gsorting's search backend was changed to a deep learning model, user features were added, and the ability to edit spam notes. Users will be able to edit their own garbage-sorting notes. The UI has also been integrated, combining the original two interfaces into one, so users can more quickly see the type of trash they are searching for and suggestions for disposal.
  
 
 
 **Languages and Tools**
 =======================
 ![images](https://github.com/htmw/2023S-czhang/blob/main/Language%20and%20Tool.jpg)
-
-**Gsorting Final Artifacts**
-====================================
 
 
 **Application Manuals**
