@@ -49,7 +49,7 @@ In the second half of the semester, Gsorting's search backend was changed to a d
 
 **GSorting Technical Paper**
 
-[View Technical Paper as PDF](https://github.com/htmw/2023S-czhang/blob/main/GSorting%20Technical%20Paper.pdf) | [Download Technical Paper as Word Document](https://docs.google.com/document/d/1OMcFK5wabUx3ajVnHugdkFdBH8R8nZdd/edit?usp=sharing&ouid=110045665395727817616&rtpof=true&sd=true)
+[View Technical Paper as PDF](https://github.com/htmw/2023S-czhang/blob/main/GSorting%20Technical%20Paper%20Final..docx.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2023S-czhang/blob/main/GSorting%20Technical%20Paper%20Final..docx)
 
 **CS691  Deliverables**      
 =======================
